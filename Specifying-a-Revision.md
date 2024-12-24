@@ -7,7 +7,18 @@ import xyz.gmitch215.gitle.import
 import xyz.gmitch215.gitle.https
 
 dependencies {
-    import(https("git.example.com/user/repository.git", checkout = "master"))
+    import(https("git.example.com/user/repository.git", checkout = "1.0.2"))
+    
+    implementation("com.example:artifact:1.0.0")
+}
+```
+
+```kotlin
+import xyz.gmitch215.gitle.import
+import xyz.gmitch215.gitle.https
+
+dependencies {
+    import(gitlab("gitlab.example.com", "user/project/subproject", checkout = "a0b1c2d3e4f5g6h7i8"))
     
     implementation("com.example:artifact:1.0.0")
 }
