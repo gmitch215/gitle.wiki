@@ -1,6 +1,7 @@
 Gitle allows you to use SSH dependencies.
 
 ```kotlin
+import xyz.gmitch215.gitle.import
 import xyz.gmitch215.gitle.ssh
 
 dependencies {
@@ -14,6 +15,7 @@ The `ssh` function also allows you to include supported Git provider functions, 
 
 ```kotlin
 import xyz.gmitch215.gitle.github
+import xyz.gmitch215.gitle.import
 import xyz.gmitch215.gitle.ssh
 
 dependencies {
