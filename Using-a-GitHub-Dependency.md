@@ -1,5 +1,3 @@
-# GitHub Dependency
-
 Gitle allows you to easily add GitHub repositories with the `github` function.
 
 ```kotlin
