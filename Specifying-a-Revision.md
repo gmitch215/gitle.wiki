@@ -15,7 +15,7 @@ dependencies {
 
 ```kotlin
 import xyz.gmitch215.gitle.import
-import xyz.gmitch215.gitle.https
+import xyz.gmitch215.gitle.gitlab
 
 dependencies {
     import(gitlab("gitlab.example.com", "user/project/subproject", checkout = "a0b1c2d3e4f5g6h7i8"))
