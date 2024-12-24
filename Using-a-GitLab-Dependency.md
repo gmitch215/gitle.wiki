@@ -1,0 +1,26 @@
+Gitle supports providing GitLab dependencies, along if they are hosted on a custom server.
+
+Note that the first parameter is for the `server`, which is `gitlab.com`. Use the slug format if you don't have a custom server.
+
+```kotlin
+import xyz.gmitch215.gitle.import
+import xyz.gmitch215.gitle.gitlab
+
+dependencies {
+    import(gitlab("MyUser/MyProject"))
+    
+    implementation("com.example:artifact:1.0.0")
+}
+```
+
+
+```kotlin
+import xyz.gmitch215.gitle.import
+import xyz.gmitch215.gitle.gitlab
+
+dependencies {
+    import("gitlab.example.com", gitlab("MyUser/MyProject"))
+    
+    implementation("com.example:artifact:1.0.0")
+}
+```
