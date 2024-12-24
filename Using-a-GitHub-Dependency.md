@@ -22,7 +22,8 @@ import xyz.gmitch215.gitle.import
 import xyz.gmitch215.gitle.github
 
 dependencies {
-    import(github("MyUser/PrivateRepository", project.findProperty("github.token")!!.toString())
+    val githubToken: String? by project
+    import(github("MyUser/PrivateRepository", githubToken)
     
     implementation("com.example:artifact:1.0.0")
 }
