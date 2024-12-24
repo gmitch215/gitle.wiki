@@ -1,0 +1,1 @@
+Copyright (c) Gregory Mitchell. All Rights Reserved.
