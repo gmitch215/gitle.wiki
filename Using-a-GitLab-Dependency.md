@@ -19,7 +19,7 @@ import xyz.gmitch215.gitle.import
 import xyz.gmitch215.gitle.gitlab
 
 dependencies {
-    import("gitlab.example.com", gitlab("MyUser/MyProject"))
+    import(gitlab("gitlab.example.com", "MyUser/MyProject"))
     
     implementation("com.example:artifact:1.0.0")
 }
