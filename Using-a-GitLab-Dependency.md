@@ -24,3 +24,22 @@ dependencies {
     implementation("com.example:artifact:1.0.0")
 }
 ```
+
+## Private Repositories
+
+To access private repositories, you must provide a `loginUsername` and a `token` supported by GitLab for cloning.
+
+
+```kotlin
+import xyz.gmitch215.gitle.import
+import xyz.gmitch215.gitle.gitlab
+
+dependencies {
+    val loginUsername: String? by project
+    val gitlabToken: String? by project
+
+    import(gitlab("gitlab.example.com", "MyUser/Private", loginUsername, gitlabToken))
+    
+    implementation("com.example:artifact:1.0.0")
+}
+```
